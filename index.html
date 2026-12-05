@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Avneet Singh Nanda - Support Engineer for SharePoint Online and OneDrive at Infosys.">
+  <title>Avneet Singh Nanda | Portfolio</title>
+  <!-- Fonts from Google Fonts: Space Grotesk for headings, Inter for text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <!-- Link our stylesheet (all the design rules live in style.css) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Decorations: glowing purple blobs behind the page, and a scroll progress bar -->
+  <div class="bg-glow" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="progress-bar" aria-hidden="true"></div>
+
+  <!-- ===== Top navigation bar ===== -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#top" class="logo gradient-text">ASN</a>
+
+      <!-- This button only appears on phones; script.js makes it open/close the menu -->
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Hero: the first thing visitors see ===== -->
+    <section class="hero container">
+      <p class="hero-greeting">Hi, I'm</p>
+      <h1 class="gradient-text">Avneet Singh Nanda</h1>
+      <!-- script.js types these phrases one by one (separated by | ) -->
+      <p class="hero-role">
+        <span class="typed" data-words="Support Engineer · SharePoint &amp; OneDrive|Power Platform Developer|Aspiring Web Developer">Support Engineer &middot; SharePoint Online &amp; OneDrive</span><span class="cursor" aria-hidden="true"></span>
+      </p>
+      <p class="hero-text">
+        I help Microsoft's enterprise customers solve SharePoint and OneDrive issues,
+        and I'm building web projects to grow from supporting software to creating it.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View my work</a>
+        <a href="#contact" class="btn btn-outline">Contact me</a>
+      </div>
+      <div class="scroll-hint" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="section container">
+      <h2>About Me</h2>
+      <p>
+        I'm a Support Engineer at Infosys. Since June 2026 I've handled SharePoint Online
+        and OneDrive cases for Microsoft's Premier and Partner Premier customers:
+        diagnosing problems, explaining fixes clearly, and seeing each case through to resolution.
+      </p>
+      <p>
+        Before that, I trained at the Infosys Mysore Development Center in SharePoint development,
+        the Power Platform, Java, Python and MySQL. I hold a B.Tech in Computer Science Engineering
+        from Guru Tegh Bahadur Institute of Technology (GGSIPU, Delhi).
+      </p>
+      <p>
+        I'm now building a series of web development projects, from this portfolio
+        to full apps with login and a database.
+      </p>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section id="experience" class="section container">
+      <h2>Experience</h2>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>Support Engineer &ndash; SharePoint Online &amp; OneDrive</h3>
+          <span class="date">Jun 2026 &ndash; Present</span>
+        </div>
+        <p class="company">Infosys &middot; Microsoft Premier &amp; Partner Premier support</p>
+        <ul>
+          <li>Troubleshoot and resolve SharePoint Online and OneDrive cases for Microsoft's enterprise customers.</li>
+          <li>Communicate technical findings and fixes clearly to customers and partners.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>System Engineer Trainee</h3>
+          <span class="date">Infosys, Mysore DC</span>
+        </div>
+        <p class="company">Generic &amp; Stream Training</p>
+        <ul>
+          <li>Performed CRUD operations on SharePoint lists using .NET CSOM, PowerShell, REST APIs and SPHttpClient.</li>
+          <li>Built client-side web parts with SPFx and customized their property panes.</li>
+          <li>Developed SharePoint extensions: Application Customizers, Command Sets and Field Customizers.</li>
+          <li>Automated workflows with Power Automate and Power Apps.</li>
+          <li>Trained in Java (OOP, data structures), MySQL (joins, subqueries) and Python (Infosys certified).</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="section container">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Microsoft 365</h3>
+          <ul class="tags">
+            <li>SharePoint Online</li>
+            <li>OneDrive</li>
+            <li>SPFx</li>
+            <li>Power Apps</li>
+            <li>Power Automate</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Programming</h3>
+          <ul class="tags">
+            <li>C# / .NET CSOM</li>
+            <li>PowerShell</li>
+            <li>Java</li>
+            <li>Python</li>
+            <li>MySQL</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Web (learning)</h3>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>REST APIs</li>
+            <li>Git &amp; GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="section container">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+
+        <article class="card project">
+          <h3>SharePoint Online Automation &amp; Integration</h3>
+          <p>
+            A training project that automates a SharePoint list end to end: lists and fields created
+            with .NET CSOM, data loaded by PowerShell scripts, a Power App to browse the data,
+            a Power Automate flow that emails on new items, and an SPFx web part for full CRUD.
+          </p>
+          <ul class="tags">
+            <li>SharePoint</li><li>.NET CSOM</li><li>PowerShell</li><li>Power Apps</li><li>SPFx</li>
+          </ul>
+        </article>
+
+        <article class="card project">
+          <h3>Personal Portfolio</h3>
+          <p>
+            This website: built from scratch with HTML, CSS and a little JavaScript,
+            responsive on phones, and hosted on GitHub Pages.
+          </p>
+          <ul class="tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+        </article>
+
+        <article class="card project upcoming">
+          <h3>Expense Tracker <span class="badge">Coming soon</span></h3>
+          <p>An interactive JavaScript tool that saves your expenses in the browser.</p>
+          <ul class="tags">
+            <li>JavaScript</li><li>localStorage</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section id="education" class="section container">
+      <h2>Education</h2>
+      <article class="card">
+        <h3>B.Tech, Computer Science Engineering</h3>
+        <p class="company">Guru Tegh Bahadur Institute of Technology &middot; GGSIPU, Delhi</p>
+      </article>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <p>I'm happy to connect about SharePoint, Microsoft 365 or web development.</p>
+      <ul class="contact-list">
+        <!-- TODO: replace with your personal email -->
+        <li><a href="mailto:your.email@example.com">your.email@example.com</a></li>
+        <!-- "tel:" links start a phone call when tapped on a phone -->
+        <li><a href="tel:+919268082809">+91 92680 82809</a></li>
+        <!-- TODO: replace with your real profile links -->
+        <li><a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <!-- script.js fills in the current year -->
+    <p>&copy; <span id="year"></span> Avneet Singh Nanda</p>
+  </footer>
+
+  <!-- Load JavaScript last, so the page content exists before the script runs -->
+  <script src="script.js"></script>
+</body>
+</html>
