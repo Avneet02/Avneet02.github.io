@@ -517,6 +517,24 @@ ul.tags {
   border-style: dashed;
 }
 
+/* "Live demo" and "Code" links at the bottom of a project card */
+.project-links {
+  display: flex;
+  gap: 18px;
+  margin-top: 16px;
+}
+
+.project-links a {
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--pink);
+  transition: color 0.2s;
+}
+
+.project-links a:hover {
+  color: var(--text);
+}
+
 .badge {
   display: inline-block;
   margin-left: 6px;
