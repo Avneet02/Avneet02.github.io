@@ -410,6 +410,22 @@ h1, h2, h3 {
   color: var(--purple);
 }
 
+.card ul li {
+  margin-bottom: 6px;
+}
+
+/* the bold label at the start of each experience bullet */
+.card ul li strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* one-line summary under the job title */
+.card-summary {
+  margin: 12px 0 0;
+  color: var(--text);
+}
+
 .card-head {
   display: flex;
   flex-wrap: wrap;
